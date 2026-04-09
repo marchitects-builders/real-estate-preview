@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jordan Blake — Compass Real Estate | East Bay Luxury Real Estate</title>
+  <meta name="description" content="Jordan Blake is a top-producing Compass real estate agent serving Oakland, Berkeley, Piedmont, and Alameda. $180M+ in sales. Find your dream East Bay home.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Jordan Blake — Compass Real Estate | East Bay Expert">
+  <meta property="og:description" content="Top 1% East Bay real estate agent. $180M+ in sales. Serving Oakland, Berkeley, Piedmont & Alameda.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&h=630&fit=crop">
+
+  <!-- Schema.org JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "RealEstateAgent",
+    "name": "Jordan Blake",
+    "description": "Top-producing Compass real estate agent serving the East Bay — Oakland, Berkeley, Piedmont, and Alameda.",
+    "url": "#",
+    "telephone": "(510) 555-0192",
+    "email": "jordan@jordanblakehomes.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1900 Broadway, Suite 200",
+      "addressLocality": "Oakland",
+      "addressRegion": "CA",
+      "postalCode": "94612"
+    },
+    "areaServed": ["Oakland", "Berkeley", "Piedmont", "Alameda"],
+    "memberOf": {
+      "@type": "Organization",
+      "name": "Compass"
+    }
+  }
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js" defer></script>
+
+  <link rel="stylesheet" href="./base.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <!-- Skip Link -->
+  <a href="#main-content" class="sr-only" style="position:absolute;top:0;left:0;z-index:9999;padding:1rem;background:var(--color-green);color:#fff;">Skip to content</a>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="#" class="logo" aria-label="Jordan Blake Home">
+        <span class="logo-text">Jordan Blake</span>
+        <span class="logo-sub">COMPASS</span>
+      </a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <ul role="list">
+          <li><a href="#listings">Listings</a></li>
+          <li><a href="#sold">Sold</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#market">Market Updates</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="#contact" class="header-cta">Schedule Consultation</a>
+      <button class="mobile-menu-btn" aria-label="Open menu" aria-expanded="false">
+        <i data-lucide="menu" aria-hidden="true"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Nav Overlay -->
+  <div class="mobile-nav-overlay" id="mobile-nav" aria-hidden="true">
+    <div class="mobile-nav-inner">
+      <button class="mobile-close-btn" aria-label="Close menu">
+        <i data-lucide="x" aria-hidden="true"></i>
+      </button>
+      <nav aria-label="Mobile navigation">
+        <ul role="list">
+          <li><a href="#listings">Listings</a></li>
+          <li><a href="#sold">Sold</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#market">Market Updates</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="#contact" class="mobile-cta">Schedule Consultation</a>
+      </nav>
+    </div>
+  </div>
+
+  <main id="main-content">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" aria-label="Hero">
+      <div class="hero-bg">
+        <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1600&h=900&fit=crop&auto=format" alt="Stunning luxury home with manicured lawn and modern architecture in the East Bay hills" width="1600" height="900" loading="eager" decoding="async">
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="hero-eyebrow">East Bay Real Estate</p>
+        <h1 class="hero-title">Your East Bay<br>Real Estate Expert</h1>
+        <p class="hero-agent">Jordan Blake — Compass</p>
+        <div class="hero-search" role="search" aria-label="Property search">
+          <div class="search-field">
+            <i data-lucide="map-pin" aria-hidden="true"></i>
+            <select aria-label="Location">
+              <option>All East Bay</option>
+              <option>Oakland</option>
+              <option>Berkeley</option>
+              <option>Piedmont</option>
+              <option>Alameda</option>
+            </select>
+          </div>
+          <div class="search-field">
+            <i data-lucide="dollar-sign" aria-hidden="true"></i>
+            <select aria-label="Price range">
+              <option>Any Price</option>
+              <option>$500K – $1M</option>
+              <option>$1M – $2M</option>
+              <option>$2M – $3M</option>
+              <option>$3M+</option>
+            </select>
+          </div>
+          <div class="search-field">
+            <i data-lucide="home" aria-hidden="true"></i>
+            <select aria-label="Property type">
+              <option>All Types</option>
+              <option>Single Family</option>
+              <option>Condo / Townhouse</option>
+              <option>Multi-Family</option>
+            </select>
+          </div>
+          <button class="search-btn" aria-label="Search properties">
+            <i data-lucide="search" aria-hidden="true"></i>
+            <span>Search</span>
+          </button>
+        </div>
+        <p class="hero-tagline">Helping families find home since 2012</p>
+      </div>
+    </section>
+
+    <!-- ===================== STATS ===================== -->
+    <section class="stats-strip" aria-label="Agent statistics">
+      <div class="stats-inner">
+        <div class="stat-item">
+          <span class="stat-number" data-target="180">0</span>
+          <span class="stat-prefix">$</span>
+          <span class="stat-suffix">M+</span>
+          <span class="stat-label">in Sales</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="350">0</span>
+          <span class="stat-suffix">+</span>
+          <span class="stat-label">Families Served</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="98">0</span>
+          <span class="stat-suffix">%</span>
+          <span class="stat-label">Client Satisfaction</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-label-top">Top</span>
+          <span class="stat-number" data-target="1">0</span>
+          <span class="stat-suffix">%</span>
+          <span class="stat-label">East Bay Agents</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FEATURED LISTINGS ===================== -->
+    <section class="section listings-section" id="listings" aria-labelledby="listings-heading">
+      <div class="section-container">
+        <div class="section-header">
+          <p class="section-eyebrow">Featured Listings</p>
+          <h2 id="listings-heading">Currently on the Market</h2>
+          <p class="section-sub">Hand-selected properties in the East Bay's most sought-after neighborhoods.</p>
+        </div>
+        <div class="listings-grid">
+          <!-- Listing 1 -->
+          <article class="property-card fade-in">
+            <div class="property-img">
+              <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=600&h=400&fit=crop&auto=format" alt="Modern luxury home with large glass windows and pool in Piedmont" width="600" height="400" loading="lazy" decoding="async">
+              <span class="property-badge">New Listing</span>
+            </div>
+            <div class="property-info">
+              <p class="property-price">$2,895,000</p>
+              <h3 class="property-address">48 Crocker Ave</h3>
+              <p class="property-location">Piedmont, CA 94611</p>
+              <div class="property-meta">
+                <span><i data-lucide="bed-double" aria-hidden="true"></i> 4 Bed</span>
+                <span><i data-lucide="bath" aria-hidden="true"></i> 3.5 Bath</span>
+                <span><i data-lucide="ruler" aria-hidden="true"></i> 3,240 sqft</span>
+              </div>
+              <a href="#contact" class="property-link">View Property <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+            </div>
+          </article>
+          <!-- Listing 2 -->
+          <article class="property-card fade-in">
+            <div class="property-img">
+              <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=600&h=400&fit=crop&auto=format" alt="Elegant craftsman-style home with green lawn in Berkeley Hills" width="600" height="400" loading="lazy" decoding="async">
+              <span class="property-badge">Open House Sat</span>
+            </div>
+            <div class="property-info">
+              <p class="property-price">$1,750,000</p>
+              <h3 class="property-address">1127 Euclid Ave</h3>
+              <p class="property-location">Berkeley, CA 94708</p>
+              <div class="property-meta">
+                <span><i data-lucide="bed-double" aria-hidden="true"></i> 3 Bed</span>
+                <span><i data-lucide="bath" aria-hidden="true"></i> 2 Bath</span>
+                <span><i data-lucide="ruler" aria-hidden="true"></i> 2,180 sqft</span>
+              </div>
+              <a href="#contact" class="property-link">View Property <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+            </div>
+          </article>
+          <!-- Listing 3 -->
+          <article class="property-card fade-in">
+            <div class="property-img">
+              <img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?w=600&h=400&fit=crop&auto=format" alt="Contemporary home with minimalist design and beautiful landscaping in Oakland Hills" width="600" height="400" loading="lazy" decoding="async">
+              <span class="property-badge">Price Reduced</span>
+            </div>
+            <div class="property-info">
+              <p class="property-price">$1,395,000</p>
+              <h3 class="property-address">6231 Sheridan Dr</h3>
+              <p class="property-location">Oakland, CA 94611</p>
+              <div class="property-meta">
+                <span><i data-lucide="bed-double" aria-hidden="true"></i> 4 Bed</span>
+                <span><i data-lucide="bath" aria-hidden="true"></i> 3 Bath</span>
+                <span><i data-lucide="ruler" aria-hidden="true"></i> 2,870 sqft</span>
+              </div>
+              <a href="#contact" class="property-link">View Property <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+            </div>
+          </article>
+        </div>
+        <p class="mls-note">Listings updated via MLS. Data provided by Bay East MLS.</p>
+      </div>
+    </section>
+
+    <!-- ===================== RECENTLY SOLD ===================== -->
+    <section class="section sold-section" id="sold" aria-labelledby="sold-heading">
+      <div class="section-container">
+        <div class="section-header">
+          <p class="section-eyebrow">Results That Speak</p>
+          <h2 id="sold-heading">Recently Sold</h2>
+          <p class="section-sub">A track record of exceeding expectations for my clients.</p>
+        </div>
+        <div class="sold-grid">
+          <article class="sold-card fade-in">
+            <div class="sold-img">
+              <img src="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?w=500&h=340&fit=crop&auto=format" alt="Recently sold luxury home in Piedmont with large porch" width="500" height="340" loading="lazy" decoding="async">
+              <span class="sold-badge">Sold</span>
+            </div>
+            <div class="sold-info">
+              <h3>215 Hillside Ave, Piedmont</h3>
+              <div class="sold-prices">
+                <div class="sold-ask"><span class="price-label">Listed</span><span>$2,200,000</span></div>
+                <div class="sold-final"><span class="price-label">Sold</span><span>$2,410,000</span></div>
+              </div>
+              <p class="sold-over">$210K over asking</p>
+            </div>
+          </article>
+          <article class="sold-card fade-in">
+            <div class="sold-img">
+              <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=500&h=340&fit=crop&auto=format" alt="Recently sold modern home in Berkeley with landscaping" width="500" height="340" loading="lazy" decoding="async">
+              <span class="sold-badge">Sold</span>
+            </div>
+            <div class="sold-info">
+              <h3>1843 Spruce St, Berkeley</h3>
+              <div class="sold-prices">
+                <div class="sold-ask"><span class="price-label">Listed</span><span>$1,595,000</span></div>
+                <div class="sold-final"><span class="price-label">Sold</span><span>$1,780,000</span></div>
+              </div>
+              <p class="sold-over">$185K over asking</p>
+            </div>
+          </article>
+          <article class="sold-card fade-in">
+            <div class="sold-img">
+              <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=500&h=340&fit=crop&auto=format" alt="Charming sold home in Alameda with bay views" width="500" height="340" loading="lazy" decoding="async">
+              <span class="sold-badge">Sold</span>
+            </div>
+            <div class="sold-info">
+              <h3>312 Central Ave, Alameda</h3>
+              <div class="sold-prices">
+                <div class="sold-ask"><span class="price-label">Listed</span><span>$1,100,000</span></div>
+                <div class="sold-final"><span class="price-label">Sold</span><span>$1,175,000</span></div>
+              </div>
+              <p class="sold-over">$75K over asking</p>
+            </div>
+          </article>
+          <article class="sold-card fade-in">
+            <div class="sold-img">
+              <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=500&h=340&fit=crop&auto=format" alt="Sold luxury property in Oakland Rockridge district" width="500" height="340" loading="lazy" decoding="async">
+              <span class="sold-badge">Sold</span>
+            </div>
+            <div class="sold-info">
+              <h3>5478 Lawton Ave, Oakland</h3>
+              <div class="sold-prices">
+                <div class="sold-ask"><span class="price-label">Listed</span><span>$1,850,000</span></div>
+                <div class="sold-final"><span class="price-label">Sold</span><span>$2,050,000</span></div>
+              </div>
+              <p class="sold-over">$200K over asking</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section class="section about-section" id="about" aria-labelledby="about-heading">
+      <div class="section-container">
+        <div class="about-grid">
+          <div class="about-image fade-in">
+            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=560&h=700&fit=crop&auto=format" alt="Jordan Blake, Compass real estate agent, professional headshot in business attire" width="560" height="700" loading="lazy" decoding="async">
+          </div>
+          <div class="about-content fade-in">
+            <p class="section-eyebrow">About Jordan</p>
+            <h2 id="about-heading">A Trusted Partner in Every Transaction</h2>
+            <p>With over 12 years of experience navigating the East Bay real estate market, I bring a deep understanding of local neighborhoods, market dynamics, and the art of negotiation to every client relationship.</p>
+            <p>As a top-producing Compass agent, I leverage cutting-edge technology, a global network, and a concierge-level approach to deliver exceptional results — whether you're buying your first home or selling a legacy property.</p>
+            <ul class="about-credentials" role="list">
+              <li><i data-lucide="award" aria-hidden="true"></i> Top 1% of East Bay agents by volume</li>
+              <li><i data-lucide="building" aria-hidden="true"></i> Compass Platinum Circle member</li>
+              <li><i data-lucide="graduation-cap" aria-hidden="true"></i> Certified Luxury Home Marketing Specialist</li>
+              <li><i data-lucide="heart" aria-hidden="true"></i> Oakland Public Schools Foundation — Board Member</li>
+              <li><i data-lucide="map" aria-hidden="true"></i> Lifelong East Bay resident — raised in Berkeley</li>
+            </ul>
+            <a href="#contact" class="btn-primary">Work With Jordan</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== MARKET UPDATES ===================== -->
+    <section class="section market-section" id="market" aria-labelledby="market-heading">
+      <div class="section-container">
+        <div class="section-header">
+          <p class="section-eyebrow">Insights &amp; Expertise</p>
+          <h2 id="market-heading">Market Updates</h2>
+          <p class="section-sub">Stay informed with the latest East Bay real estate trends and analysis.</p>
+        </div>
+        <div class="market-grid">
+          <article class="market-card fade-in">
+            <div class="market-img">
+              <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=500&h=300&fit=crop&auto=format" alt="Residential neighborhood representing the East Bay housing market" width="500" height="300" loading="lazy" decoding="async">
+            </div>
+            <div class="market-content">
+              <span class="market-date">January 15, 2026</span>
+              <h3>East Bay Market Report — Q1 2026</h3>
+              <p>Median home prices in the East Bay rose 4.2% year-over-year. Inventory remains tight in Piedmont and Berkeley Hills, while Oakland sees growing buyer activity.</p>
+              <a href="#" class="market-link">Read Report <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+            </div>
+          </article>
+          <article class="market-card fade-in">
+            <div class="market-img">
+              <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?w=500&h=300&fit=crop&auto=format" alt="Financial charts representing real estate market analysis" width="500" height="300" loading="lazy" decoding="async">
+            </div>
+            <div class="market-content">
+              <span class="market-date">December 8, 2025</span>
+              <h3>Is Now a Good Time to Sell?</h3>
+              <p>With interest rates stabilizing and demand strong, East Bay sellers are well-positioned heading into 2026. Here's what the data tells us.</p>
+              <a href="#" class="market-link">Read More <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+            </div>
+          </article>
+          <article class="market-card fade-in">
+            <div class="market-img">
+              <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=500&h=300&fit=crop&auto=format" alt="Modern buildings representing neighborhood development" width="500" height="300" loading="lazy" decoding="async">
+            </div>
+            <div class="market-content">
+              <span class="market-date">November 20, 2025</span>
+              <h3>5 Neighborhoods to Watch in 2026</h3>
+              <p>From Temescal's continued renaissance to Alameda's waterfront developments — the East Bay neighborhoods where smart buyers are looking now.</p>
+              <a href="#" class="market-link">Read More <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TESTIMONIALS ===================== -->
+    <section class="section testimonials-section" aria-labelledby="testimonials-heading">
+      <div class="section-container">
+        <div class="section-header">
+          <p class="section-eyebrow">Client Stories</p>
+          <h2 id="testimonials-heading">What My Clients Say</h2>
+        </div>
+        <div class="testimonials-grid">
+          <blockquote class="testimonial-card fade-in">
+            <div class="testimonial-stars" aria-label="5 star rating">
+              <i data-lucide="star" aria-hidden="true"></i>
+              <i data-lucide="star" aria-hidden="true"></i>
+              <i data-lucide="star" aria-hidden="true"></i>
+              <i data-lucide="star" aria-hidden="true"></i>
+              <i data-lucide="star" aria-hidden="true"></i>
+            </div>
+            <p>"Jordan made selling our home of 20 years feel effortless. Their market knowledge and negotiation skills got us $200K over asking. We couldn't have asked for a better advocate."</p>
+            <footer>
+              <cite><strong>Sarah &amp; Michael Chen</strong></cite>
+              <span>Sold in Piedmont</span>
+            </footer>
+          </blockquote>
+          <blockquote class="testimonial-card fade-in">
+            <div class="testimonial-stars" aria-label="5 star rating">
+              <i data-lucide="star" aria-hidden="true"></i>
+              <i data-lucide="star" aria-hidden="true"></i>
+              <i data-lucide="star" aria-hidden="true"></i>
+              <i data-lucide="star" aria-hidden="true"></i>
+              <i data-lucide="star" aria-hidden="true"></i>
+            </div>
+            <p>"As first-time buyers in this crazy market, we were terrified. Jordan was patient, strategic, and somehow found us our dream home in Rockridge — on our budget. A true professional."</p>
+            <footer>
+              <cite><strong>David &amp; Priya Patel</strong></cite>
+              <span>Bought in Oakland</span>
+            </footer>
+          </blockquote>
+          <blockquote class="testimonial-card fade-in">
+            <div class="testimonial-stars" aria-label="5 star rating">
+              <i data-lucide="star" aria-hidden="true"></i>
+              <i data-lucide="star" aria-hidden="true"></i>
+              <i data-lucide="star" aria-hidden="true"></i>
+              <i data-lucide="star" aria-hidden="true"></i>
+              <i data-lucide="star" aria-hidden="true"></i>
+            </div>
+            <p>"We've worked with Jordan on three transactions now — buying, selling, and investing. Consistent excellence every time. There's simply nobody better in the East Bay."</p>
+            <footer>
+              <cite><strong>Marcus &amp; Lisa Thompson</strong></cite>
+              <span>Bought &amp; Sold in Berkeley</span>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SELLER/BUYER CTAs ===================== -->
+    <section class="section cta-split-section" aria-label="Get started">
+      <div class="cta-split">
+        <div class="cta-panel cta-sell fade-in">
+          <div class="cta-panel-content">
+            <i data-lucide="trending-up" aria-hidden="true"></i>
+            <h2>Thinking of Selling?</h2>
+            <p>Get a complimentary Comparative Market Analysis to understand your home's value in today's market. My data-driven approach and Compass marketing platform ensure maximum exposure.</p>
+            <a href="#contact" class="btn-outline">Request a Free CMA</a>
+          </div>
+        </div>
+        <div class="cta-panel cta-buy fade-in">
+          <div class="cta-panel-content">
+            <i data-lucide="search" aria-hidden="true"></i>
+            <h2>Ready to Buy?</h2>
+            <p>Whether you know exactly what you want or are just beginning to explore, I'll guide you through every step. Let's start with a personalized search consultation — no pressure.</p>
+            <a href="#contact" class="btn-outline">Book a Consultation</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT FORM ===================== -->
+    <section class="section contact-section" id="contact" aria-labelledby="contact-heading">
+      <div class="section-container">
+        <div class="contact-grid">
+          <div class="contact-info fade-in">
+            <p class="section-eyebrow">Get in Touch</p>
+            <h2 id="contact-heading">Let's Start a Conversation</h2>
+            <p>Whether you're buying, selling, or simply curious about the market — I'm here to help. Reach out and let's discuss your real estate goals.</p>
+            <div class="contact-details">
+              <div class="contact-item">
+                <i data-lucide="phone" aria-hidden="true"></i>
+                <div>
+                  <strong>Phone</strong>
+                  <a href="tel:+15105550192">(510) 555-0192</a>
+                </div>
+              </div>
+              <div class="contact-item">
+                <i data-lucide="mail" aria-hidden="true"></i>
+                <div>
+                  <strong>Email</strong>
+                  <a href="mailto:jordan@jordanblakehomes.com">jordan@jordanblakehomes.com</a>
+                </div>
+              </div>
+              <div class="contact-item">
+                <i data-lucide="map-pin" aria-hidden="true"></i>
+                <div>
+                  <strong>Office</strong>
+                  <span>1900 Broadway, Suite 200<br>Oakland, CA 94612</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <form class="contact-form fade-in" aria-label="Contact form" onsubmit="event.preventDefault(); this.querySelector('.form-success').style.display='flex'; this.querySelector('.form-fields').style.display='none';">
+            <div class="form-fields">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name">Full Name *</label>
+                  <input type="text" id="name" name="name" required placeholder="Your name">
+                </div>
+                <div class="form-group">
+                  <label for="email">Email *</label>
+                  <input type="email" id="email" name="email" required placeholder="your@email.com">
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="phone">Phone</label>
+                  <input type="tel" id="phone" name="phone" placeholder="(510) 555-0000">
+                </div>
+                <div class="form-group">
+                  <label for="interest">I'm Looking To</label>
+                  <select id="interest" name="interest">
+                    <option value="">Select one</option>
+                    <option value="buy">Buy a Home</option>
+                    <option value="sell">Sell My Home</option>
+                    <option value="both">Buy &amp; Sell</option>
+                    <option value="curious">Just Curious</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" placeholder="Tell me about your real estate goals..."></textarea>
+              </div>
+              <fieldset class="form-group contact-pref">
+                <legend>Preferred Contact Method</legend>
+                <div class="radio-group">
+                  <label class="radio-label"><input type="radio" name="contact_method" value="email" checked> Email</label>
+                  <label class="radio-label"><input type="radio" name="contact_method" value="phone"> Phone</label>
+                  <label class="radio-label"><input type="radio" name="contact_method" value="text"> Text</label>
+                </div>
+              </fieldset>
+              <button type="submit" class="btn-primary btn-full">Send Message</button>
+            </div>
+            <div class="form-success" style="display:none;">
+              <i data-lucide="check-circle" aria-hidden="true"></i>
+              <h3>Message Sent</h3>
+              <p>Thank you for reaching out. I'll get back to you within 24 hours.</p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="footer-logo">Jordan Blake</span>
+          <span class="footer-logo-sub">COMPASS</span>
+          <p class="footer-tagline">Your trusted East Bay real estate partner.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><i data-lucide="instagram" aria-hidden="true"></i></a>
+            <a href="#" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><i data-lucide="facebook" aria-hidden="true"></i></a>
+            <a href="#" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><i data-lucide="linkedin" aria-hidden="true"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <h3>Navigation</h3>
+            <ul role="list">
+              <li><a href="#listings">Listings</a></li>
+              <li><a href="#sold">Recently Sold</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#market">Market Updates</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3>Areas Served</h3>
+            <ul role="list">
+              <li>Oakland</li>
+              <li>Berkeley</li>
+              <li>Piedmont</li>
+              <li>Alameda</li>
+              <li>East Bay Hills</li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3>Contact</h3>
+            <ul role="list">
+              <li><a href="tel:+15105550192">(510) 555-0192</a></li>
+              <li><a href="mailto:jordan@jordanblakehomes.com">jordan@jordanblakehomes.com</a></li>
+              <li>1900 Broadway, Suite 200<br>Oakland, CA 94612</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-compliance">
+        <div class="footer-compliance-row">
+          <div class="equal-housing">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="currentColor" aria-label="Equal Housing Opportunity">
+              <path d="M16 2L2 14h4v16h20V14h4L16 2zm0 3.5L26 14v14.5H6V14l10-8.5z"/>
+              <rect x="10" y="17" width="12" height="2"/>
+              <rect x="10" y="21" width="12" height="2"/>
+              <text x="16" y="15" text-anchor="middle" font-size="5" font-weight="700">=</text>
+            </svg>
+            <span>Equal Housing Opportunity</span>
+          </div>
+        </div>
+
+        <p>Jordan Blake, DRE# 01987654 — Licensed Real Estate Agent, State of California</p>
+        <p>Compass — DRE# 01527235</p>
+        <p>Equal Housing Opportunity. We are pledged to the letter and spirit of U.S. policy for the achievement of equal housing opportunity throughout the Nation. We encourage and support an affirmative advertising and marketing program in which there are no barriers to obtaining housing because of race, color, religion, sex, handicap, familial status, or national origin.</p>
+        <p>Listing information deemed reliable but not guaranteed. Data provided by Bay East MLS. IDX information is provided exclusively for consumers' personal, non-commercial use and may not be used for any purpose other than to identify prospective properties consumers may be interested in purchasing.</p>
+        <p>This site complies with the Fair Housing Act. If you believe you have been discriminated against, contact HUD at 1-800-669-9777.</p>
+        <p>This is not intended to solicit currently listed properties.</p>
+
+        <div class="footer-legal-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Accessibility Statement</a>
+        </div>
+
+        <p class="footer-copyright">&copy; 2026 Jordan Blake | Compass. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
